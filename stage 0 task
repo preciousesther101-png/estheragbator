@@ -1,0 +1,40 @@
+echo ‘agbatoresther’
+ mkdir agbatoresther
+mkdir biocomputing
+cd biocomputing
+wget https://raw.githubusercontent.com/josoga2/dataset-repos/main/wildtype.fna
+wget https://raw.githubusercontent.com/josoga2/dataset-repos/main/wildtype.gbk
+wget https://raw.githubusercontent.com/josoga2/dataset-repos/main/wildtype.gbk
+mv wildtype.fna agbatoresther
+rm wildtype.gbk
+grep ‘tatatata’ wildtype.fna
+awk -F “,” ‘{ print ‘tatatata’}’ wildtype.fna
+sort wildtype.fna
+sort -u wildtype.fna 
+sort -u wildtype.fna  > mutant_file.txt
+nano wildtype.gbk.1
+awk -F “\t” ‘{print $ LOCUS}’ wildtype.gbk.1
+awk -F"\t" '{print $ SOURCE}' wildtype.gbk.1
+grep '/gene=' wildtype.gbk.1
+history
+ls
+cd ../ 
+ls
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+conda –version
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+conda create -n funtools python=3.10
+conda activate funtools
+conda install figlet
+ls figlet
+conda install bwa
+conda install blast
+conda install samtools
+conda install bedtools
+conda install spades.py
+conda install bcftools
+conda install fasp
+conda install multiqc
